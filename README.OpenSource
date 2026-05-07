@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "dav1d",
+        "License": "BSD-2-Clause",
+        "License File": "COPYING",
+        "Version Number": "fcbc3d1b93f91c709293ed9faea8b7cbcac9030b",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/videolan/dav1d.git@fcbc3d1b93f91c709293ed9faea8b7cbcac9030b",
+        "Description": "第三方软件dav1d，AV1跨平台解码器"
+    }
+]
